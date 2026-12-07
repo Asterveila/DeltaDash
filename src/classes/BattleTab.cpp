@@ -18,7 +18,7 @@ BattleTab* BattleTab::create(const std::string& character, const CharacterAttrib
         ret->autorelease();
         return ret;
     }
-    CC_SAFE_DELETE(ret);
+    delete ret;
     return nullptr;
 }
 

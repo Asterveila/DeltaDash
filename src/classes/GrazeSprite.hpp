@@ -2,7 +2,7 @@
 #include <Geode/Geode.hpp>
 #include <Geode/binding/SimplePlayer.hpp>
 #define MORE_ICONS_EVENTS
-#include <hiimjustin000.more_icons/include/MoreIcons.hpp>
+#include <hiimjustin000.more_icons/MoreIcons.hpp>
 
 using namespace geode::prelude;
 

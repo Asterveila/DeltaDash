@@ -14,22 +14,9 @@ class $modify(MyPauseLayer, PauseLayer) {
         PauseLayer::customSetup();
 
         auto winSize = CCDirector::sharedDirector()->getWinSize();
-        auto menu = this->getChildByID("left-button-menu");
+        auto menu = this->m_mainLayer->getChildByID("left-button-menu");
 
-        if (!menu) {
-            menu = CCMenu::create();
-            menu->setLayout(
-                ColumnLayout::create()
-                    ->setGap(4.f)
-                    ->setAxisAlignment(AxisAlignment::End)
-                    ->setAxisReverse(true)
-                    ->setCrossAxisOverflow(false)
-            );
-            menu->setPosition({36.f, winSize.height / 2});
-            menu->setContentSize({40, winSize.height - 40.f});
-            menu->setZOrder(10);
-            this->addChild(menu);
-        }
+        if (!menu) return;
 
         auto spr = CCSprite::createWithSpriteFrameName("openModSettings.png"_spr);
         auto btn = CCMenuItemSpriteExtra::create(

@@ -78,7 +78,7 @@ class $modify(TPBaseLayer, GJBaseGameLayer) {
         grazeSprite->showGrazeEffect(0.3f);
     }
 
-    void collisionCheckObjects(PlayerObject* player, gd::vector<GameObject*>* objs, int objectCount, float dt) {
+    void collisionCheckObjects(PlayerObject* player, std::vector<GameObject*>* objs, int objectCount, float dt) {
         GJBaseGameLayer::collisionCheckObjects(player, objs, objectCount, dt);
 
         auto playLayer = PlayLayer::get();
