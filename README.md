@@ -2,6 +2,11 @@
 
 Bring Deltarune's Battle System to Geometry Dash!
 
+![Mod Version](https://api.geode-sdk.org/v1/mods/saritahhh.deltadash/status_badge?stat=version)
+![Downloads](https://api.geode-sdk.org/v1/mods/saritahhh.deltadash/status_badge?stat=downloads)
+![GD Version](https://api.geode-sdk.org/v1/mods/saritahhh.deltadash/status_badge?stat=gd_version)
+![Geode Version](https://api.geode-sdk.org/v1/mods/saritahhh.deltadash/status_badge?stat=geode_version)
+
 # Overview
 ***DeltaDash*** Replicates a TON of aspects from Deltarune's battle system to spice up your GD Gameplay! Such as:
 - A fully fledged HP System!
